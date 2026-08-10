@@ -1,0 +1,10 @@
+# Data and generated reports are not tracked; see README for how to regenerate them
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+reports/*
+!reports/.gitkeep
+
+__pycache__/
+*.pyc
+.DS_Store
